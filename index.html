@@ -909,8 +909,35 @@ footer a{color:#fff!important}
 }
 </style>
 
+<style id="lavoir-christmas-decoration">
+/* L’AVOIR festive season — December 2026 */
+.christmas-garland{position:relative;isolation:isolate;height:58px;overflow:hidden;background:linear-gradient(180deg,#071b12 0%,#0b2117 70%,#101010 100%);display:flex;align-items:flex-start;justify-content:center;z-index:11}
+.christmas-garland:before{content:"";position:absolute;left:-2%;right:-2%;top:-27px;height:65px;border-bottom:5px solid #174b31;border-radius:0 0 50% 50%;box-shadow:0 5px 8px #0008}
+.christmas-garland:after{content:"";position:absolute;left:0;right:0;top:18px;height:2px;background:linear-gradient(90deg,transparent,#b69b58 15%,#174b31 50%,#b69b58 85%,transparent);opacity:.8}
+.garland-lights{position:relative;z-index:2;width:min(94%,1100px);display:flex;justify-content:space-around;align-items:flex-start;padding-top:15px}
+.garland-light{width:10px;height:14px;border-radius:45% 45% 50% 50%;display:block;position:relative;box-shadow:0 0 7px currentColor,0 0 14px currentColor;animation:holidayGlow 1.8s ease-in-out infinite alternate}
+.garland-light:before{content:"";position:absolute;width:4px;height:4px;top:-3px;left:3px;background:#b8a879;border-radius:1px}
+.garland-light:nth-child(4n+1){color:#ff3154;background:#ff3154;animation-delay:-.2s}
+.garland-light:nth-child(4n+2){color:#ffd447;background:#ffd447;animation-delay:-.8s}
+.garland-light:nth-child(4n+3){color:#35d6a0;background:#35d6a0;animation-delay:-1.2s}
+.garland-light:nth-child(4n){color:#5aa8ff;background:#5aa8ff;animation-delay:-.5s}
+@keyframes holidayGlow{from{opacity:.48;filter:brightness(.75)}to{opacity:1;filter:brightness(1.5)}}
+.christmas-baubles{position:absolute;inset:0;pointer-events:none;z-index:12}
+.christmas-bauble{position:absolute;top:0;width:28px;height:38px;border-radius:50%;background:radial-gradient(circle at 32% 25%,#fff9 0 5%,transparent 22%),radial-gradient(circle at 35% 30%,#f8d879,#a92337 58%,#5c0718 100%);box-shadow:inset -5px -5px 8px #0007,0 3px 8px #0008}
+.christmas-bauble:before{content:"";position:absolute;width:8px;height:5px;top:-4px;left:10px;background:#c5a65d;border-radius:2px 2px 0 0}
+.christmas-bauble:after{content:"";position:absolute;width:1px;height:var(--drop,22px);background:#c5a65d;left:13px;top:calc(-1 * var(--drop,22px))}
+.christmas-bauble.gold{background:radial-gradient(circle at 32% 25%,#fff9 0 5%,transparent 22%),radial-gradient(circle at 35% 30%,#fff0ad,#c18a25 58%,#70430b 100%)}
+.christmas-bauble.blue{background:radial-gradient(circle at 32% 25%,#fff9 0 5%,transparent 22%),radial-gradient(circle at 35% 30%,#b9e8ff,#2679bd 58%,#123354 100%)}
+.christmas-bauble.left{left:7%;top:15px;--drop:17px}
+.christmas-bauble.center{left:50%;top:22px;width:23px;height:31px;--drop:24px}
+.christmas-bauble.right{right:8%;top:12px;--drop:14px}
+@media(max-width:600px){.christmas-garland{height:46px}.garland-lights{padding-top:13px}.garland-light{width:8px;height:11px}.christmas-bauble{transform:scale(.82);transform-origin:top center}.christmas-bauble.left{left:4%}.christmas-bauble.right{right:4%}}
+@media(prefers-reduced-motion:reduce){.garland-light{animation:none}}
+</style>
 </head>
 <body>
+<div class="christmas-garland" aria-hidden="true"><div class="garland-lights"><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span><span class="garland-light"></span></div><div class="christmas-baubles"><span class="christmas-bauble left"></span><span class="christmas-bauble gold center"></span><span class="christmas-bauble blue right"></span></div></div>
+
 <header><div class="top"><div class="brand">L’AVOIR</div><div><div class="tag">International Fashion Desk</div><div class="site-icons" aria-label="L’AVOIR direct links"><a href="https://www.instagram.com/lavoir.editorial/" target="_blank" rel="noopener" title="Instagram">IG</a><a href="https://lavoirarg.substack.com/" target="_blank" rel="noopener" title="Substack">S</a><a href="https://www.linkedin.com/in/revistalavoir" target="_blank" rel="noopener" title="LinkedIn">in</a><a href="https://x.com/LAVOIRARG" target="_blank" rel="noopener" title="X — L’AVOIR">@</a><a class="membership-link subscribe-trigger" href="#subscribe-modal" aria-label="Subscribe to L’AVOIR for free">SUBSCRIBE FREE ↓</a></div></div></div><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu"><span class="menu-toggle-label">EXPLORE MENU</span><span class="menu-chevron" aria-hidden="true">⌄</span></button><div class="nav-drawer" id="site-menu"><nav aria-label="Main navigation"><a href="#fashion-news">Latest Stories</a><a href="#fashion-week">Fashion</a><a href="#culture">Culture</a><a href="#industry">Industry</a><a href="#houses">Fashion Houses</a><a href="#interviews">Interviews</a><a href="english-selection.html">Archive</a><a href="#press">Press Room</a></nav></div></header>
 <main>
 <section class="hero hero-cover"><div class="hero-copy"><div class="kicker">LONDON · FASHION &amp; CULTURE</div><h1>London Rolls Out the Red Carpet</h1><div class="hero-rule"></div><p class="intro">A closer look at the latest story placing London in the international spotlight, where fashion, culture and the city’s creative scene meet.</p><p class="language-note">Read the full report on Substack.</p><a class="hero-read" href="https://lavoirarg.substack.com/p/london-rolls-out-the-red-carpet-for?r=8o6915&amp;utm_campaign=post&amp;utm_medium=web&amp;showWelcomeOnShare=true" target="_blank" rel="noopener noreferrer">Read the story →</a></div></section>
