@@ -1024,7 +1024,12 @@ header .nav-drawer nav{margin:0 -10px!important;padding:12px 10px!important;just
   <div class="scene-rope" aria-hidden="true"><span class="rope-line"></span><span class="rope-santa">🎅🏻</span></div>
 </section>
 <!-- Playful holiday visitors inspired by the supplied Grinch references -->
-\n<main>
+\n<div class="lavoir-news-ticker" role="region" aria-label="Latest news">
+  <span class="ticker-label">LATEST</span>
+  <div class="ticker-window"><div class="ticker-track" id="lavoir-ticker-track"><span class="ticker-loading">The latest from L’AVOIR</span></div></div>
+  <a class="ticker-all" href="https://lavoirarg.substack.com/" target="_blank" rel="noopener">ALL NEWS ↗</a>
+</div>
+<main>
 <section class="hero hero-cover"><div class="hero-copy"><div class="kicker">LONDON · FASHION &amp; CULTURE</div><h1>London Rolls Out the Red Carpet</h1><div class="hero-rule"></div><p class="intro">A closer look at the latest story placing London in the international spotlight, where fashion, culture and the city’s creative scene meet.</p><p class="language-note">Read the full report on Substack.</p><a class="hero-read" href="https://lavoirarg.substack.com/p/london-rolls-out-the-red-carpet-for?r=8o6915&amp;utm_campaign=post&amp;utm_medium=web&amp;showWelcomeOnShare=true" target="_blank" rel="noopener noreferrer">Read the story →</a></div></section>
 
 <section class="featured" aria-label="Featured stories">
@@ -1357,4 +1362,60 @@ header .nav-drawer nav{margin:0 -10px!important;padding:12px 10px!important;just
 })();
 </script>
 
-</body></html>
+<style id="lavoir-clean-news-ticker">
+/* A calmer editorial front page: one ticker carries the daily flow of headlines. */
+.lavoir-news-ticker{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:18px;background:#101010;color:#fff;padding:13px clamp(16px,4vw,58px);min-height:48px;border-bottom:1px solid #333;overflow:hidden}
+.ticker-label{font:700 9px/1 Arial,sans-serif;letter-spacing:2px;color:#e4bd9a;white-space:nowrap}
+.ticker-window{overflow:hidden;min-width:0;position:relative}
+.ticker-track{display:flex;align-items:center;gap:42px;width:max-content;white-space:nowrap;animation:lavoirTickerMove 100s linear infinite}
+.ticker-track:hover{animation-play-state:paused}
+.ticker-track a{color:#fff;text-decoration:none;font:500 11px/1.4 Arial,sans-serif;letter-spacing:.25px}
+.ticker-track a:before{content:"◆";font-size:7px;color:#c9a47e;margin-right:12px;vertical-align:2px}
+.ticker-track a:hover{text-decoration:underline;color:#e4bd9a}
+.ticker-loading{font-size:11px;color:#ccc}
+.ticker-all{font:700 9px/1 Arial,sans-serif;letter-spacing:1.4px;color:#fff;text-decoration:none;white-space:nowrap;border-left:1px solid #555;padding-left:17px}
+.ticker-all:hover{color:#e4bd9a}
+@keyframes lavoirTickerMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.featured{padding-top:30px!important}
+.featured-head{margin-bottom:16px!important}
+.featured-grid{grid-auto-columns:minmax(250px,1fr);grid-auto-flow:column;grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding-bottom:12px}
+.featured-grid .feature-card{scroll-snap-align:start;min-width:250px;max-width:340px}
+.featured-grid .feature-card:nth-child(n+4){display:none!important}
+#fashion-news .article,#fashion-week .article,#industry .article{display:none!important}
+#fashion-news,#fashion-week,#industry{padding:28px 0!important}
+#fashion-news .section-head,#fashion-week .section-head,#industry .section-head{margin:0!important;padding:0!important;border:0!important}
+#fashion-news .section-head h2,#fashion-week .section-head h2,#industry .section-head h2{font-size:22px!important}
+#fashion-news .section-head span,#fashion-week .section-head span,#industry .section-head span{font-size:9px!important}
+#fashion-news:after,#fashion-week:after,#industry:after{content:"Explore the latest headlines in the news ticker above, or visit the full editorial archive on Substack.";display:block;margin-top:8px;color:#786b66;font:12px/1.6 Arial,sans-serif}
+@media(max-width:650px){.lavoir-news-ticker{grid-template-columns:auto minmax(0,1fr);gap:10px;padding:12px 14px}.ticker-all{display:none}.ticker-track{gap:28px;animation-duration:75s}.ticker-track a{font-size:10px}.featured-grid .feature-card{min-width:78vw;max-width:78vw}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none;overflow-x:auto}}
+</style>
+<script id="lavoir-news-ticker-script">
+(function(){
+ const track=document.getElementById('lavoir-ticker-track');
+ if(!track)return;
+ const sourceSections=['#fashion-news','#fashion-week','#industry'];
+ const seen=new Set(),items=[];
+ sourceSections.forEach(selector=>{
+  document.querySelectorAll(selector+' article').forEach(article=>{
+   const title=article.querySelector('h3');
+   const link=article.querySelector('a[href]');
+   if(!title||!link)return;
+   const label=title.textContent.trim();
+   const href=link.href;
+   if(label&&href&&!seen.has(href)){seen.add(href);items.push({label,href});}
+  });
+ });
+ document.querySelectorAll('.featured .feature-card').forEach(article=>{
+  const title=article.querySelector('h3');
+  const link=article.querySelector('a[href]');
+  if(!title||!link)return;
+  const label=title.textContent.trim(),href=link.href;
+  if(label&&href&&!seen.has(href)){seen.add(href);items.push({label,href});}
+ });
+ if(!items.length){track.innerHTML='<span class="ticker-loading">Latest stories — visit the L’AVOIR archive</span>';return;}
+ const makeSet=()=>items.map(item=>{const a=document.createElement('a');a.href=item.href;a.target='_blank';a.rel='noopener noreferrer';a.textContent=item.label;return a;});
+ track.replaceChildren(...makeSet(),...makeSet());
+})();
+</script>
+\n</body></html>
