@@ -1,8 +1,103 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><meta name="description" content="L’AVOIR Industry — luxury, business, sustainability and innovation."><title>L’AVOIR — Industry</title>
-<style>:root{--wine:#5a1020;--ink:#f2e6d5;--paper:#5a1020;--muted:#8a625f;--line:rgba(245,241,235,.22)}*{box-sizing:border-box;margin:0;padding:0}body{background:var(--ink);color:var(--paper);font-family:Arial,Helvetica,sans-serif}a{color:var(--paper)}header{border-bottom:1px solid rgba(90,16,32,.22);padding:25px 5vw}.top{display:flex;justify-content:space-between;gap:30px;align-items:center}.brand{font-size:13px;letter-spacing:7px}.tag{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted)}nav{display:flex;flex-wrap:wrap;gap:22px;margin-top:20px}nav a{text-decoration:none;font-size:10px;letter-spacing:1.8px;text-transform:uppercase}main{max-width:1320px;margin:auto;padding:0 5vw}.hero{padding:100px 0 80px;border-bottom:1px solid rgba(90,16,32,.22)}.kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:25px}h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(60px,10vw,140px);line-height:.86;letter-spacing:-4px}.intro{font-family:Georgia,serif;font-size:clamp(18px,2vw,26px);line-height:1.35;max-width:800px;margin-top:42px;color:#5a1020}section{padding:75px 0;border-bottom:1px solid rgba(90,16,32,.22)}.section-head{display:flex;justify-content:space-between;gap:25px;align-items:baseline;margin-bottom:38px}.section-head h2{font-family:Georgia,serif;font-size:36px;font-weight:400}.section-head span{font-size:10px;letter-spacing:2px;color:var(--muted);text-transform:uppercase}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(90,16,32,.18);border:1px solid rgba(90,16,32,.22)}.card{background:var(--ink);min-height:270px;padding:32px;display:flex;flex-direction:column;justify-content:space-between}.meta{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}.card h3{font-family:Georgia,serif;font-size:30px;font-weight:400;margin:28px 0 14px}.card p{color:#6f4b4a;line-height:1.6;max-width:560px}.read,.back{display:inline-block;margin-top:22px;text-decoration:none;font-size:10px;letter-spacing:2px;text-transform:uppercase;border-bottom:1px solid var(--paper);padding-bottom:6px}.back{margin-top:35px}footer{padding:55px 5vw;color:#8a625f;font-size:10px;letter-spacing:1.5px;display:flex;justify-content:space-between}@media(max-width:700px){.top,.section-head{display:block}.tag{margin-top:12px}.grid{grid-template-columns:1fr}h1{letter-spacing:-2px}}</style></head>
+<style>:root{--wine:#5a1020;--ink:#f2e6d5;--paper:#5a1020;--muted:#8a625f;--line:rgba(245,241,235,.22)}*{box-sizing:border-box;margin:0;padding:0}body{background:var(--ink);color:var(--paper);font-family:Arial,Helvetica,sans-serif}a{color:var(--paper)}header{border-bottom:1px solid rgba(90,16,32,.22);padding:25px 5vw}.top{display:flex;justify-content:space-between;gap:30px;align-items:center}.brand{font-size:13px;letter-spacing:7px}.tag{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted)}nav{display:flex;flex-wrap:wrap;gap:22px;margin-top:20px}nav a{text-decoration:none;font-size:10px;letter-spacing:1.8px;text-transform:uppercase}main{max-width:1320px;margin:auto;padding:0 5vw}.hero{padding:100px 0 80px;border-bottom:1px solid rgba(90,16,32,.22)}.kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:25px}h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(60px,10vw,140px);line-height:.86;letter-spacing:-4px}.intro{font-family:Georgia,serif;font-size:clamp(18px,2vw,26px);line-height:1.35;max-width:800px;margin-top:42px;color:#5a1020}section{padding:75px 0;border-bottom:1px solid rgba(90,16,32,.22)}.section-head{display:flex;justify-content:space-between;gap:25px;align-items:baseline;margin-bottom:38px}.section-head h2{font-family:Georgia,serif;font-size:36px;font-weight:400}.section-head span{font-size:10px;letter-spacing:2px;color:var(--muted);text-transform:uppercase}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(90,16,32,.18);border:1px solid rgba(90,16,32,.22)}.card{background:var(--ink);min-height:270px;padding:32px;display:flex;flex-direction:column;justify-content:space-between}.meta{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}.card h3{font-family:Georgia,serif;font-size:30px;font-weight:400;margin:28px 0 14px}.card p{color:#6f4b4a;line-height:1.6;max-width:560px}.read,.back{display:inline-block;margin-top:22px;text-decoration:none;font-size:10px;letter-spacing:2px;text-transform:uppercase;border-bottom:1px solid var(--paper);padding-bottom:6px}.back{margin-top:35px}footer{padding:55px 5vw;color:#8a625f;font-size:10px;letter-spacing:1.5px;display:flex;justify-content:space-between}@media(max-width:700px){.top,.section-head{display:block}.tag{margin-top:12px}.grid{grid-template-columns:1fr}h1{letter-spacing:-2px}}</style>
+<style id="industry-editorial-redesign">
+:root{--aqua:#00819D;--ink:#111;--paper:#fff;--muted:#777;--line:rgba(0,0,0,.14)}
+body{background:var(--paper);color:var(--ink)}
+a{color:inherit}
+header{border-bottom:1px solid var(--line);padding:22px 5vw}
+.brand{font-weight:700;letter-spacing:7px;color:var(--ink)}
+.tag,.kicker,.meta{color:var(--aqua)}
+nav a{color:var(--ink);transition:color .2s}
+nav a:hover,.read:hover,.back:hover{color:var(--aqua)}
+.hero{padding:clamp(65px,9vw,120px) 0 65px;border-bottom:1px solid var(--line)}
+.hero h1{color:var(--ink)}
+.intro{color:#444}
+section{border-bottom:1px solid var(--line)}
+.section-head h2{color:var(--ink)}
+.section-head span{color:var(--aqua)}
+.grid{background:var(--line);border:1px solid var(--line);gap:1px}
+.card{background:#fff;min-height:300px;transition:background .25s}
+.card:hover{background:#f7fbfc}
+.card h3{color:var(--ink);line-height:1.12}
+.card p{color:#555}
+.read,.back{color:var(--aqua);border-color:var(--aqua)}
+footer{color:#777;border-top:1px solid var(--line)}
+.industry-rotator{padding:58px 0 70px;border-bottom:1px solid var(--line)}
+.industry-rotator-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
+.industry-rotator-head h2{font:400 clamp(30px,4vw,46px)/1 Georgia,serif}
+.industry-rotator-head span{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--aqua)}
+.industry-slides{position:relative;overflow:hidden;background:#111;min-height:clamp(360px,48vw,590px)}
+.industry-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .7s ease;display:grid;grid-template-columns:1.2fr .8fr}
+.industry-slide.is-active{opacity:1;visibility:visible;position:relative}
+.industry-slide img{width:100%;height:100%;min-height:clamp(360px,48vw,590px);object-fit:cover;display:block}
+.industry-slide-copy{padding:clamp(25px,5vw,65px);display:flex;flex-direction:column;justify-content:center;background:#111;color:#fff}
+.industry-slide-copy .meta{color:#62c4d3}
+.industry-slide-copy h3{font:400 clamp(28px,4vw,52px)/1.08 Georgia,serif;margin:22px 0}
+.industry-slide-copy p{color:#ddd;line-height:1.65;font-size:14px}
+.industry-slide-copy a{color:#7dd8e5;text-decoration:none;font-size:10px;letter-spacing:2px;text-transform:uppercase;margin-top:28px;align-self:flex-start;border-bottom:1px solid #7dd8e5;padding-bottom:7px}
+.industry-rotator-controls{display:flex;align-items:center;justify-content:space-between;margin-top:18px}
+.industry-arrow{border:1px solid var(--aqua);background:transparent;color:var(--aqua);width:40px;height:40px;border-radius:50%;font-size:19px;cursor:pointer}
+.industry-arrow:hover{background:var(--aqua);color:#fff}
+.industry-dots{display:flex;gap:9px;align-items:center}
+.industry-dot{width:7px;height:7px;border:0;border-radius:50%;background:#c7d5d8;cursor:pointer;padding:0}
+.industry-dot.is-active{background:var(--aqua);width:22px;border-radius:8px}
+@media(max-width:760px){
+ .industry-slide,.industry-slide.is-active{grid-template-columns:1fr}
+ .industry-slide img{min-height:260px;height:58vw;max-height:380px}
+ .industry-slide-copy{min-height:260px;padding:28px}
+ .industry-rotator-head{align-items:start;flex-direction:column}
+ .card{min-height:250px;padding:25px}
+ .card h3{font-size:26px}
+}
+@media(prefers-reduced-motion:reduce){.industry-slide{transition:none}}
+</style>
+
+</head>
 <body><header><div class="top"><div class="brand">L’AVOIR</div><div class="tag">International Fashion Desk</div></div><nav><a href="index.html">Home</a><a href="index.html#fashion-week">Fashion Week</a><a href="index.html#houses">Houses</a><a href="index.html#interviews">Interviews</a><a href="culture.html">Culture</a><a href="industry.html">Industry</a><a href="index.html#press">Press Room</a></nav></header>
 <main><section class="hero"><div class="kicker">L’AVOIR · International Fashion Desk</div><h1>INDUSTRY</h1><p class="intro">The business behind fashion: luxury, commerce, sustainability, innovation and the transformation of the international market.</p></section>
+
+<section class="industry-rotator" aria-label="Featured industry stories">
+ <div class="industry-rotator-head"><h2>Industry in Focus</h2><span>Selected stories · L’AVOIR</span></div>
+ <div class="industry-slides" id="industry-slides">
+  <article class="industry-slide is-active" aria-hidden="false">
+   <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1500&q=88" alt="Fashion model walking in a contemporary runway presentation" loading="eager">
+   <div class="industry-slide-copy"><div class="meta">Technology · Artificial Intelligence · 2 December 2026</div><h3>Fashion Enters the Era of Artificial Precision</h3><p>Black Forest Labs and Graswald AI introduce TEXTUR 1, a generative platform focused on fabric, cut, stitching and brand-detail fidelity.</p><a href="https://lavoirarg.substack.com/p/fashion-enters-the-era-of-artificial?r=8o6915" target="_blank" rel="noopener noreferrer">Read the story →</a></div>
+  </article>
+  <article class="industry-slide" aria-hidden="true">
+   <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1500&q=88" alt="Curated fashion garments and accessories" loading="lazy">
+   <div class="industry-slide-copy"><div class="meta">Italian Fashion · Exports · 2 December 2026</div><h3>Italian Fashion Consolidates Its Recovery</h3><p>Exports, industrial districts and international tourism support the recovery of Italy’s fashion sector, while skills shortages and digital transition remain key challenges.</p><a href="https://lavoirarg.substack.com/p/italian-fashion-consolidates-its?r=8o6915" target="_blank" rel="noopener noreferrer">Read the story →</a></div>
+  </article>
+  <article class="industry-slide" aria-hidden="true">
+   <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1500&q=88" alt="Fashion retail and shopping experience" loading="lazy">
+   <div class="industry-slide-copy"><div class="meta">Luxury · Executive Leadership · 2 December 2026</div><h3>Leadership Shift at the Top of Luxury</h3><p>LVMH appoints Damien Bertrand as the new CEO of Louis Vuitton, in a leadership transition effective January 2027.</p><a href="https://lavoirarg.substack.com/p/leadership-shift-at-the-top-of-luxury?r=8o6915" target="_blank" rel="noopener noreferrer">Read the story →</a></div>
+  </article>
+  <article class="industry-slide" aria-hidden="true">
+   <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1500&q=88" alt="Textile and garment production details" loading="lazy">
+   <div class="industry-slide-copy"><div class="meta">Textile Manufacturing · Industry</div><h3>Revolution in Textile Manufacturing</h3><p>A closer look at the developments reshaping textile manufacturing and the future of the global fashion industry.</p><a href="https://lavoirarg.substack.com/p/revolution-in-textile-manufacturing?r=8o6915" target="_blank" rel="noopener noreferrer">Read the story →</a></div>
+  </article>
+ </div>
+ <div class="industry-rotator-controls"><button class="industry-arrow" id="industry-prev" type="button" aria-label="Previous story">←</button><div class="industry-dots" id="industry-dots"><button class="industry-dot is-active" type="button" aria-label="Show story 1"></button><button class="industry-dot" type="button" aria-label="Show story 2"></button><button class="industry-dot" type="button" aria-label="Show story 3"></button><button class="industry-dot" type="button" aria-label="Show story 4"></button></div><button class="industry-arrow" id="industry-next" type="button" aria-label="Next story">→</button></div>
+</section>
+<script id="industry-rotator-script">
+(()=>{
+ const root=document.getElementById('industry-slides');if(!root)return;
+ const slides=[...root.querySelectorAll('.industry-slide')],dots=[...document.querySelectorAll('#industry-dots .industry-dot')];
+ const prev=document.getElementById('industry-prev'),next=document.getElementById('industry-next');
+ let index=0,timer=null;
+ const show=n=>{index=(n+slides.length)%slides.length;slides.forEach((s,i)=>{const active=i===index;s.classList.toggle('is-active',active);s.setAttribute('aria-hidden',String(!active));});dots.forEach((d,i)=>d.classList.toggle('is-active',i===index));};
+ const stop=()=>{if(timer){clearInterval(timer);timer=null;}};
+ const start=()=>{stop();if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>show(index+1),5200);};
+ prev.addEventListener('click',()=>{show(index-1);start();});
+ next.addEventListener('click',()=>{show(index+1);start();});
+ dots.forEach((d,i)=>d.addEventListener('click',()=>{show(i);start();}));
+ root.addEventListener('mouseenter',stop);root.addEventListener('mouseleave',start);
+ root.addEventListener('focusin',stop);root.addEventListener('focusout',start);
+ document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
+ show(0);start();
+})();
+</script>
+
 <section><div class="section-head"><h2>Industry Archive</h2><span>L’AVOIR Stories</span></div><div class="grid">
 <div class="card"><div><div class="meta">Industry · Technology · Artificial Intelligence<br>2 December 2026</div><h3>Fashion Enters the Era of Artificial Precision: Black Forest Labs and Graswald AI Unveil TEXTUR 1</h3><p>A new generative platform developed for fashion visual production promises greater fidelity to fabrics, cuts, stitching and brand details, with PUMA and G-STAR among its early adopters.</p></div><a class="read" href="https://lavoirarg.substack.com/p/fashion-enters-the-era-of-artificial?r=8o6915&amp;utm_campaign=post&amp;utm_medium=web&amp;showWelcomeOnShare=true" target="_blank" rel="noopener noreferrer">Read story →</a></div>
 <div class="card"><div><div class="meta">Luxury · Creative Leadership · Alexander McQueen<br>2 December 2026</div><h3>Luxury Chessboard Shifts: Virginia Burlina Is the New Creative Director of Alexander McQueen</h3><p>The Italian designer takes the creative helm at Alexander McQueen after working at Maison Margiela, in a new chapter for the Kering-owned British house.</p></div><a class="read" href="https://lavoirarg.substack.com/p/luxury-chessboard-shifts-virginia?r=8o6915" target="_blank" rel="noopener noreferrer">Read story →</a></div>
