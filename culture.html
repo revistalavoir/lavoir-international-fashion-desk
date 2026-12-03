@@ -26,12 +26,101 @@ section{padding:75px 0;border-bottom:1px solid rgba(90,16,32,.22)}.section-head{
 footer{padding:55px 5vw;color:#8a625f;font-size:10px;letter-spacing:1.5px;display:flex;justify-content:space-between}
 @media(max-width:700px){.top,.section-head{display:block}.tag{margin-top:12px}.grid{grid-template-columns:1fr}h1{letter-spacing:-2px}}
 </style>
+
+<style id="culture-editorial-redesign">
+:root{--aqua:#00819D;--ink:#111;--paper:#fff;--muted:#777;--line:rgba(0,0,0,.14)}
+body{background:var(--paper);color:var(--ink)}a{color:inherit}
+header{border-bottom:1px solid var(--line);padding:22px 5vw}
+.brand{font-weight:700;letter-spacing:7px;color:var(--ink)}
+.tag,.kicker,.meta{color:var(--aqua)}
+nav a{color:var(--ink);transition:color .2s}nav a:hover,.read:hover,.back:hover{color:var(--aqua)}
+.hero{padding:clamp(65px,9vw,120px) 0 65px;border-bottom:1px solid var(--line)}
+.hero h1{color:var(--ink)}.intro{color:#444}
+section{border-bottom:1px solid var(--line)}
+.section-head h2{color:var(--ink)}.section-head span{color:var(--aqua)}
+.grid{background:var(--line);border:1px solid var(--line);gap:1px}
+.card{background:#fff;min-height:300px;transition:background .25s}
+.card:hover{background:#f7fbfc}.card h3{color:var(--ink);line-height:1.12}.card p{color:#555}
+.read,.back{color:var(--aqua);border-color:var(--aqua)}
+footer{color:#777;border-top:1px solid var(--line)}
+.culture-rotator{padding:58px 0 70px;border-bottom:1px solid var(--line)}
+.culture-rotator-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
+.culture-rotator-head h2{font:400 clamp(30px,4vw,46px)/1 Georgia,serif}
+.culture-rotator-head span{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--aqua)}
+.culture-slides{position:relative;overflow:hidden;background:#111;min-height:clamp(360px,48vw,590px)}
+.culture-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .7s ease;display:grid;grid-template-columns:1.2fr .8fr}
+.culture-slide.is-active{opacity:1;visibility:visible;position:relative}
+.culture-slide img{width:100%;height:100%;min-height:clamp(360px,48vw,590px);object-fit:cover;display:block}
+.culture-slide-copy{padding:clamp(25px,5vw,65px);display:flex;flex-direction:column;justify-content:center;background:#111;color:#fff}
+.culture-slide-copy .meta{color:#62c4d3}
+.culture-slide-copy h3{font:400 clamp(28px,4vw,52px)/1.08 Georgia,serif;margin:22px 0}
+.culture-slide-copy p{color:#ddd;line-height:1.65;font-size:14px}
+.culture-slide-copy a{color:#7dd8e5;text-decoration:none;font-size:10px;letter-spacing:2px;text-transform:uppercase;margin-top:28px;align-self:flex-start;border-bottom:1px solid #7dd8e5;padding-bottom:7px}
+.culture-rotator-controls{display:flex;align-items:center;justify-content:space-between;margin-top:18px}
+.culture-arrow{border:1px solid var(--aqua);background:transparent;color:var(--aqua);width:40px;height:40px;border-radius:50%;font-size:19px;cursor:pointer}
+.culture-arrow:hover{background:var(--aqua);color:#fff}
+.culture-dots{display:flex;gap:9px;align-items:center}
+.culture-dot{width:7px;height:7px;border:0;border-radius:50%;background:#c7d5d8;cursor:pointer;padding:0}
+.culture-dot.is-active{background:var(--aqua);width:22px;border-radius:8px}
+@media(max-width:760px){
+ .top,.section-head{display:block}.tag{margin-top:12px}
+ .culture-rotator-head{align-items:start;flex-direction:column}
+ .culture-slide,.culture-slide.is-active{grid-template-columns:1fr}
+ .culture-slide img{min-height:260px;height:58vw;max-height:380px}
+ .culture-slide-copy{min-height:260px;padding:28px}
+ .grid{grid-template-columns:1fr}.card{min-height:250px;padding:25px}.card h3{font-size:26px}h1{letter-spacing:-2px}
+}
+@media(prefers-reduced-motion:reduce){.culture-slide{transition:none}}
+</style>
+
 </head>
 <body>
 <header><div class="top"><div class="brand">L’AVOIR</div><div class="tag">International Fashion Desk</div></div>
 <nav><a href="index.html">Home</a><a href="index.html#fashion-week">Fashion Week</a><a href="index.html#houses">Houses</a><a href="index.html#interviews">Interviews</a><a href="culture.html">Culture</a><a href="industry.html">Industry</a><a href="index.html#press">Press Room</a></nav></header>
 <main>
 <section class="hero"><div class="kicker">L’AVOIR · International Fashion Desk</div><h1>CULTURE</h1><p class="intro">Fashion, art, cinema, photography and design. An editorial space exploring the culture surrounding fashion and the images that shape an era.</p></section>
+
+<section class="culture-rotator" aria-label="Featured culture stories">
+ <div class="culture-rotator-head"><h2>Culture in Focus</h2><span>Fashion · Art · Image · Ideas</span></div>
+ <div class="culture-slides" id="culture-slides">
+  <article class="culture-slide is-active" aria-hidden="false">
+   <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1500&q=88" alt="Fashion editorial portrait in a sculptural look" loading="eager">
+   <div class="culture-slide-copy"><div class="meta">Fashion · Culture</div><h3>Dressing with Emotion</h3><p>At Celine, Michael Rider proposes a functional, spontaneous and emotional approach to dressing, bringing the clothes back to the centre.</p><a href="https://lavoirarg.substack.com/p/celine?r=8o6915" target="_blank" rel="noopener noreferrer">Read the story →</a></div>
+  </article>
+  <article class="culture-slide" aria-hidden="true">
+   <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1500&q=88" alt="Contemporary art installation in a gallery space" loading="lazy">
+   <div class="culture-slide-copy"><div class="meta">Fashion · Art</div><h3>Fashion Moves into the Realm of Costume</h3><p>Comme des Garçons takes the collection into theatrical, experimental territory, where volume and visual construction transform the body.</p><a href="https://lavoirarg.substack.com/p/comme-des-garcons-lleva-la-coleccion?r=8o6915" target="_blank" rel="noopener noreferrer">Read the story →</a></div>
+  </article>
+  <article class="culture-slide" aria-hidden="true">
+   <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1500&q=88" alt="Editorial fashion portrait with a dramatic silhouette" loading="lazy">
+   <div class="culture-slide-copy"><div class="meta">Fashion · Image</div><h3>When Dark Romanticism Becomes Predictable</h3><p>A critical reading of Ann Demeulemeester: aesthetic consistency, black, leather and silk, yet a proposition that loses its element of surprise.</p><a href="https://lavoirarg.substack.com/p/ann-demeulemeester-cuando-el-romanticismo?r=8o6915" target="_blank" rel="noopener noreferrer">Read the story →</a></div>
+  </article>
+  <article class="culture-slide" aria-hidden="true">
+   <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1500&q=88" alt="Cinema screen and film auditorium" loading="lazy">
+   <div class="culture-slide-copy"><div class="meta">Cinema · Photography · Visual Culture</div><h3>The Images That Shape an Era</h3><p>Explore the visual language connecting cinema, photography, design and fashion in the wider cultural conversation.</p><a href="https://lavoirarg.substack.com" target="_blank" rel="noopener noreferrer">Explore L’AVOIR on Substack →</a></div>
+  </article>
+ </div>
+ <div class="culture-rotator-controls"><button class="culture-arrow" id="culture-prev" type="button" aria-label="Previous story">←</button><div class="culture-dots" id="culture-dots"><button class="culture-dot is-active" type="button" aria-label="Show story 1"></button><button class="culture-dot" type="button" aria-label="Show story 2"></button><button class="culture-dot" type="button" aria-label="Show story 3"></button><button class="culture-dot" type="button" aria-label="Show story 4"></button></div><button class="culture-arrow" id="culture-next" type="button" aria-label="Next story">→</button></div>
+</section>
+<script id="culture-rotator-script">
+(()=>{
+ const root=document.getElementById('culture-slides');if(!root)return;
+ const slides=[...root.querySelectorAll('.culture-slide')],dots=[...document.querySelectorAll('#culture-dots .culture-dot')];
+ const prev=document.getElementById('culture-prev'),next=document.getElementById('culture-next');
+ let index=0,timer=null;
+ const show=n=>{index=(n+slides.length)%slides.length;slides.forEach((s,i)=>{const active=i===index;s.classList.toggle('is-active',active);s.setAttribute('aria-hidden',String(!active));});dots.forEach((d,i)=>d.classList.toggle('is-active',i===index));};
+ const stop=()=>{if(timer){clearInterval(timer);timer=null;}};
+ const start=()=>{stop();if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>show(index+1),5200);};
+ prev.addEventListener('click',()=>{show(index-1);start();});
+ next.addEventListener('click',()=>{show(index+1);start();});
+ dots.forEach((d,i)=>d.addEventListener('click',()=>{show(i);start();}));
+ root.addEventListener('mouseenter',stop);root.addEventListener('mouseleave',start);
+ root.addEventListener('focusin',stop);root.addEventListener('focusout',start);
+ document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
+ show(0);start();
+})();
+</script>
+
 <section><div class="section-head"><h2>Culture Archive</h2><span>L’AVOIR Stories</span></div>
 <div class="grid">
 <div class="card"><div><div class="meta">Fashion · Culture</div><h3>Dressing with Emotion</h3><p>At Celine, Michael Rider proposes a functional, spontaneous and emotional approach to dressing, bringing the clothes back to the centre.</p></div><a class="read" href="https://lavoirarg.substack.com/p/celine?r=8o6915" target="_blank" rel="noopener">Read story →</a></div>
